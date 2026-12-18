@@ -12,7 +12,6 @@
     { k: "T2", n: "Tema 2", d: "Diseño conceptual y patrones de UI" },
     { k: "T3", n: "Tema 3", d: "Evaluación de UX e interfaces" },
     { k: "T4", n: "Tema 4", d: "Modelado, MDE y DDD" },
-    { k: "HARIA", n: "HARIA", d: "La herramienta del profesor" },
     { k: "T5", n: "Tema 5", d: "GRASP y SOLID" },
     { k: "T6.1", n: "Tema 6.1", d: "Lógica de negocio" },
     { k: "T6.2", n: "Tema 6.2", d: "Acceso a datos y ORM" },
@@ -27,7 +26,7 @@
     E19e: "Examen ene 2018/2019", E24e: "Examen ene 2024", DP: "Daypo", N: "Nueva · diapositivas 2026"
   };
   // Reparto de un examen de 30 preguntas (pesos de las convocatorias reales + énfasis de 2026)
-  const PESOS = { T1: 2, T2: 3, T3: 3, T4: 2, HARIA: 3, T5: 4, "T6.1": 2, "T6.2": 2, T7: 2, T8: 4, T9: 2, T10: 1 };
+  const PESOS = { T1: 2, T2: 3, T3: 3, T4: 3, T5: 4, "T6.1": 2, "T6.2": 2, T7: 2, T8: 5, T9: 3, T10: 1 };
   const EXAMEN = new Date("2027-01-08T09:00:00+01:00");
   const NEG = /\b(NO|FALSA|FALSO|INCORRECTA|EVITAR)\b/;
 
@@ -188,7 +187,7 @@
       <section class="hero">
         <div>
           <h1>Prepara el test de DSM con preguntas de examen</h1>
-          <p class="lead">${Q.length} preguntas de los doce bloques: las de los exámenes de 2013 a 2024, las de Daypo y otras nuevas sobre las diapositivas de 2026. La opción más larga no suele ser la buena.</p>
+          <p class="lead">${Q.length} preguntas de teoría de los Temas 1 al 10: las de los exámenes de 2013 a 2024, las de Daypo y otras nuevas sobre las diapositivas de 2026. La opción más larga no suele ser la buena.</p>
           <div class="row">
             <a class="btn big" href="#/simulacro">Hacer un simulacro</a>
             <a class="btn big ghost" href="#/practica">Practicar con corrección</a>
@@ -230,7 +229,7 @@
     const c = S.set.sim;
     main.innerHTML = `
       <div class="page-h"><h1>Simulacro de examen</h1>
-      <p>Preguntas repartidas por tema con el peso de las convocatorias reales, más HARIA y patrones, que este curso pesan más. No verás si aciertas hasta entregar. Puedes dejar preguntas en blanco y marcar las dudosas.</p></div>
+      <p>Preguntas repartidas por tema con el peso de las convocatorias reales y más patrones (GRASP, SOLID y GoF), que es lo que más cae. No verás si aciertas hasta entregar. Puedes dejar preguntas en blanco y marcar las dudosas.</p></div>
       <form class="panel cfg" id="f">
         <fieldset><legend>Número de preguntas</legend><div class="chips">
           ${[20, 30, 40, 60].map(n => `<label class="chip"><input type="radio" name="n" value="${n}" ${c.n == n ? "checked" : ""}><span>${n}${n === 30 ? " (como en enero)" : ""}</span></label>`).join("")}

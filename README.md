@@ -2,7 +2,8 @@
 
 Web de práctica tipo test para el examen de teoría de **Diseño de Sistemas Multimedia** (Universidad de Alicante, 3.º de Ingeniería Multimedia).
 
-- 754 preguntas de 12 bloques: Temas 1 a 10, HARIA y los ejercicios de patrones GoF.
+- 597 preguntas de teoría de los Temas 1 a 10, con los ejercicios de patrones GRASP, SOLID y GoF.
+- Sin HARIA ni preguntas de código (EF Core, LINQ, HQL, xUnit, ASP.NET Core, Bootstrap, CSS): eso entra en prácticas. Están excluidas en `js/banco-core.js` sin renumerar los IDs.
 - Preguntas de los exámenes de 2013, 2015, 2018/2019 y 2024, de los Daypo de otros alumnos y nuevas a partir de las diapositivas del curso 2026.
 - Cuando las claves antiguas se contradicen, la respuesta sigue la diapositiva de 2026 y la explicación lo indica.
 - Las opciones se barajan en cada intento (salvo las que dicen «Todas / Ninguna de las anteriores») y los distractores están equilibrados en longitud: la opción más larga es la correcta solo en el 23 % de los casos.
@@ -12,7 +13,7 @@ Web de práctica tipo test para el examen de teoría de **Diseño de Sistemas Mu
 - **Simulacro**: 20, 30, 40 o 60 preguntas repartidas por tema como en enero, con tiempo, penalización opcional y hoja de respuestas. La nota se ve al entregar.
 - **Práctica**: corrección y explicación tras cada respuesta, con filtro por temas, fuente (examen real, Daypo, nueva) y dificultad.
 - **Por temas**: todas las preguntas de un tema, en práctica o en examen.
-- **Todas las preguntas**: las 754 barajadas, con la posición guardada para seguir otro día.
+- **Todas las preguntas**: las 597 barajadas, con la posición guardada para seguir otro día.
 - **Repaso de falladas**: cada fallo vuelve hasta acertarlo dos veces seguidas.
 - **Modo trampa**: solo las difíciles y las de «¿cuál NO…?».
 
