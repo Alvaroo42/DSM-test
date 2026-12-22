@@ -67,7 +67,7 @@
   const mmss = s => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
   const letters = q => (q.o.length === 2 && q.o[0] === "Verdadero" ? ["V", "F"] : ["A", "B", "C", "D"]);
   const daysLeft = () => Math.max(0, Math.ceil((EXAMEN - new Date()) / 86400000));
-  const srcTags = q => q.src.map(s => `<span class="tag ${s[0] === "E" ? "real" : s === "DP" ? "dp" : ""}">${esc(SRC[s] || s)}</span>`).join("");
+  const srcTags = q => q.src.map(s => `<span class="tag ${s[0] === "E" ? "real" : s === "DP" ? "dp" : ""}">${esc(SRC[s] || s)}</span>`).join("") + (q.old ? '<span class="tag old" title="Salió en exámenes antiguos, pero su contenido ya no está en las diapositivas de 2026">No está en diapositivas 2026</span>' : "");
 
   // ——— Tema claro / oscuro ———
   function applyTheme() {

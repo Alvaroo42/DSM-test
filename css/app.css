@@ -293,3 +293,6 @@ dialog .row { margin-top: 1.2rem; justify-content: flex-end; }
   .opt, .btn, .nav a, .mode { transition: background-color .15s, border-color .15s, color .15s; }
   .qbar .prog i { transition: width .25s; }
 }
+
+.tag.old { border-style: dashed; color: var(--graphite, #3a3f4a); background: transparent; }
+[data-theme=dark] .tag.old { color: #c3c8d4; }
