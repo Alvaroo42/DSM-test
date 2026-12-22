@@ -187,7 +187,7 @@
       <section class="hero">
         <div>
           <h1>Prepara el test de DSM con preguntas de examen</h1>
-          <p class="lead">${Q.length} preguntas de teoría de los Temas 1 al 10: las de los exámenes de 2013 a 2024, las de Daypo y otras nuevas sobre las diapositivas de 2026. La opción más larga no suele ser la buena.</p>
+          <p class="lead">${Q.length} preguntas de teoría de los Temas 1 al 10: las de los exámenes de 2013 a 2024, las de Daypo y otras nuevas, todas comprobadas contra las diapositivas de 2026. La opción más larga no suele ser la buena.</p>
           <div class="row">
             <a class="btn big" href="#/simulacro">Hacer un simulacro</a>
             <a class="btn big ghost" href="#/practica">Practicar con corrección</a>

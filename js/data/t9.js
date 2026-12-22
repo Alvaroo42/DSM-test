@@ -62,5 +62,6 @@ B.add("T9", [
 ["N", "¿Cuál de estos patrones NO reúne ASP.NET Core MVC según el tema?", ["Front Controller", "Master Template (_Layout)", "TO Assembler", "Model View Presenter"], 3, "Reúne Front Controller, MVC, Master Template, TO Assembler y PRG.", 3],
 ["N", "En la Parte 1, la página de Petstore mal hecha mezcla SQL, regla de negocio y pintado de la tabla. ¿Qué problema tiene?", ["Bajo acoplamiento y alta cohesión", "Alto acoplamiento y baja cohesión", "Demasiadas capas", "Falta de un ORM"], 1, "Todos los patrones del tema buscan bajo acoplamiento y alta cohesión.", 1],
 ["N", "En el resumen del Tema 9 Parte 2, ¿qué patrón se asocia a _Layout.cshtml con @RenderBody()?", ["Front Controller", "Master Template", "Transfer Object Assembler", "Post/Redirect/Get"], 1, "En el Tema 10 el mismo _Layout se presenta como Composite View.", 3],
-["N", "En la comparativa, ¿cuál de los cuatro patrones tiene la vista sin poder probarse sin IU («difícil»)?", ["MVC", "MVP", "MVVM", "Ninguno"], 0, "MVP y MVVM son testeables sin IU.", 2]
+["N", "En la comparativa, ¿cuál de los cuatro patrones tiene la vista sin poder probarse sin IU («difícil»)?", ["MVC", "MVP", "MVVM", "Ninguno"], 0, "MVP y MVVM son testeables sin IU.", 2],
+["DP", "La Vista recibe los datos del ViewModel y los muestra al usuario.", ["Verdadero", "Falso"], 0, "Verdadero. El ViewModel lleva solo lo que la pantalla necesita (incluso datos calculados o relacionados); un assembler lo construye a partir de la EN y la vista lo pinta.", 1]
 ]);
